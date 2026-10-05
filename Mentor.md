@@ -5,3 +5,15 @@ Vandaag ben ik voor het eerst begonnen met het mentoring voor de eerste jaars st
 De studenten hebben een opdracht gekozen waarbij de opdrachtgever een briefing zou houden in de ochtend. Maar ze hebben daarvoor eerst een mindmap moeten maken waar ze alle punten hebben moeten opschrijven waar ze al van weten en hebben kunnen vinden. Vervolgens hebben de studenten een vragenlijst gemaakt voor onderwerpen waar ze nog niet van weten die ze gaan stellen na de briefing aan de opdrachtgever.
 
 Tijdens de briefing heb ik een beetje geholpen en de studenten aangestuurd bij vragen en wat het beste is om met elkaar te kunnen communiceren. Ik na de briefing de studenten geholpen met hun briefing en wat er nog allemaal moet gebeuren.
+
+## Sprint 14 Mentoring 5-10-2026 (Week 3)
+
+Vandaag heb ik de workshop doorgelezen waar studenten hun code moeten gaan refactoren, dat houdt dus in dat ze hun code moeten opschonen en duidelijker moeten maken door middel van: TABS, Whitespace (ENTER) te gaan gebruiken in hun HTML en CSS. Eerst hebben de studenten zelf gereflecteerd hoe zij ruimte geven in hun code en hun eigen bevindingen op het Whiteboard geschreven
+
+Vervolgens heb ik elk student zijn of haar code bekeken en tips gegeven waar in ze in hun HTML TABs en ENTERs kunnen gebruiken om ruimte te maken om hun code meer leesbaar te maken.
+
+Nadat ik ze tips heb gegeven zijn ze een issue gaan maken voor het refactoren en hebben ze de aanpassingen naar het issue gecommit. Ik heb de studenten nog nagevraagd of ze nog feedback issues hadden ontvangen van andere mentoren die hun vorige week vrijdag (2-10-2026) een Code & Design review hebben gegeven. Tot mijn verbazing bleek het zo te zijn dat ze via mondeling hun feedback hebben ontvangen dat hun code er goed uit zag, maar dat bleek dus niet zo te zijn toen ik hun live website had bekeken.
+
+Ik heb 2 studenten een code review gegeven voor hun website waar ze wat verbetering kunnen toepassen aan hun code om wat problemen te kunnen oplossen.
+
+Ik heb bijvoorbeeld [Celeste](https://github.com/celeste0012/the-client-website/issues/16) en [Rowyn](https://github.com/rowynn-eu/fdnd-client-website/issues/29) issue's ingeschoten met een hoop feedback die ze kunnen toepassen in hun code om hun problemen op te loseen.
