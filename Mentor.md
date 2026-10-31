@@ -17,3 +17,12 @@ Nadat ik ze tips heb gegeven zijn ze een issue gaan maken voor het refactoren en
 Ik heb 2 studenten een code review gegeven voor hun website waar ze wat verbetering kunnen toepassen aan hun code om wat problemen te kunnen oplossen.
 
 Ik heb bijvoorbeeld [Celeste](https://github.com/celeste0012/the-client-website/issues/16) en [Rowyn](https://github.com/rowynn-eu/fdnd-client-website/issues/29) issue's ingeschoten met een hoop feedback die ze kunnen toepassen in hun code om hun problemen op te loseen.
+
+## Sprint 15 mentoring 26-10-2026 (Week 2)
+
+Vandaag heb ik de studenten geholpen met de workshop over Kleur en Contrast. De bedoeling van de workshop was dat de studenten in inspect mode hun website gingen testen voor kleurenblindheid, ik was het eerste uurtje er helaas niet bij omdat ik naar de orthodontist moest gaan. Maar ik heb gelukkig de studenten op weg geholpen met de WCAG richtlijnen en dat ze met de Colour Contrast Analyser hun design/website moesten gaan controleren. 
+
+En het bleek zo te zijn dat het design van Visual Thinking niet voldoet aan de WCAG richtlijnen. 
+De kleuren voldoen niet aan het contrast en moeten daarom veranderd worden, de studenten die aan het project werken gaan dit dus meenemen naar de sprint review om de opdrachtgever toe te lichten en dit in een issue genoteerd.
+
+Verder heb ik een student geholpen om een carousel te maken voor haar website die ze niet wist te maken, ook heb ik haar HTML een beetje opgeschoond door wat elementen weg te halen die ze niet hoeft te gebruiken.
